@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imkerverein Bad Abbach/Saal</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-yellow-50 text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-yellow-600 text-white py-6 shadow-md">
+    <div class="container mx-auto px-6 flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Imkerverein Bad Abbach/Saal</h1>
+      <nav>
+        <ul class="flex space-x-6 text-lg">
+          <li><a href="#home" class="hover:underline">Start</a></li>
+          <li><a href="#ansprechpartner" class="hover:underline">Ansprechpartner</a></li>
+          <li><a href="#termine" class="hover:underline">Termine</a></li>
+          <li><a href="#kontakt" class="hover:underline">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="text-center py-16 bg-yellow-100">
+    <h2 class="text-4xl font-bold mb-4">Willkommen beim Imkerverein Bad Abbach/Saal</h2>
+    <p class="text-lg max-w-2xl mx-auto">Gemeinsam für den Schutz der Bienen, die Förderung der Imkerei und den Erhalt der Natur.</p>
+  </section>
+
+  <!-- Ansprechpartner -->
+  <section id="ansprechpartner" class="py-12 container mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-6 text-yellow-700">Ansprechpartner</h3>
+    <div class="bg-white rounded-2xl shadow-md p-6 max-w-md">
+      <p class="text-xl font-semibold">Martin Wallisch</p>
+      <p class="text-gray-700">E-Mail: <a href="mailto:wallimartl@gmail.com" class="text-yellow-600 hover:underline">wallimartl@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- Termine -->
+  <section id="termine" class="py-12 bg-yellow-100">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-6 text-yellow-700">Nächste Termine</h3>
+      <div class="bg-white rounded-2xl shadow-md p-6 max-w-lg">
+        <h4 class="text-xl font-semibold">Weihnachtsfeier</h4>
+        <p><strong>Datum:</strong> 16. November 2025</p>
+        <p><strong>Uhrzeit:</strong> 14:30 Uhr</p>
+        <p><strong>Ort:</strong> Gasthaus Zeller, Mitterfecking</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontaktformular -->
+  <section id="kontakt" class="py-12 container mx-auto px-6">
+    <h3 class="text-3xl font-bold mb-6 text-yellow-700">Kontaktformular</h3>
+    <form class="bg-white shadow-md rounded-2xl p-6 max-w-lg">
+      <label class="block mb-2 font-semibold">Name</label>
+      <input type="text" class="w-full border border-gray-300 rounded-lg p-2 mb-4" placeholder="Ihr Name" required>
+
+      <label class="block mb-2 font-semibold">E-Mail</label>
+      <input type="email" class="w-full border border-gray-300 rounded-lg p-2 mb-4" placeholder="Ihre E-Mail" required>
+
+      <label class="block mb-2 font-semibold">Nachricht</label>
+      <textarea class="w-full border border-gray-300 rounded-lg p-2 mb-4" rows="4" placeholder="Ihre Nachricht..." required></textarea>
+
+      <button type="submit" class="bg-yellow-600 text-white px-6 py-2 rounded-lg hover:bg-yellow-700">Senden</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-yellow-600 text-white text-center py-4 mt-12">
+    <p>&copy; 2025 Imkerverein Bad Abbach/Saal – Alle Rechte vorbehalten.</p>
+  </footer>
+</body>
+</html>
